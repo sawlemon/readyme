@@ -1,0 +1,134 @@
+[
+  {
+    "question": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Transfer Text Protocol",
+      "HyperText Transmission Process",
+      "Hyper Transfer Text Protocol"
+    ],
+    "answer": "HyperText Transfer Protocol",
+    "reasoning": "HTTP stands for HyperText Transfer Protocol. It is the foundation of data communication on the World Wide Web, defining how messages are formatted and transmitted between web servers and browsers."
+  },
+  {
+    "question": "Which data structure uses FIFO (First In, First Out) ordering?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Binary Tree",
+      "Hash Map"
+    ],
+    "answer": "Queue",
+    "reasoning": "A Queue follows FIFO ordering — the first element added is the first one removed, like a line at a store. A Stack, by contrast, uses LIFO (Last In, First Out)."
+  },
+  {
+    "question": "What is the time complexity of binary search?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "reasoning": "Binary search divides the search space in half with each step, so it takes at most log₂(n) comparisons to find the target in a sorted array of n elements."
+  },
+  {
+    "question": "In CSS, which property is used to change the text color of an element?",
+    "options": [
+      "font-color",
+      "text-color",
+      "color",
+      "foreground-color"
+    ],
+    "answer": "color",
+    "reasoning": "The 'color' property in CSS sets the foreground color of an element's text content. Despite seeming generic, 'color' specifically targets text color. There is no 'font-color' or 'text-color' property in CSS."
+  },
+  {
+    "question": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Simple Query Language",
+      "Standard Question Language",
+      "Sequential Query Logic"
+    ],
+    "answer": "Structured Query Language",
+    "reasoning": "SQL stands for Structured Query Language. It is the standard language for managing and manipulating relational databases, used for querying, inserting, updating, and deleting data."
+  },
+  {
+    "question": "Which of the following is NOT a JavaScript primitive type?",
+    "options": [
+      "string",
+      "boolean",
+      "array",
+      "symbol"
+    ],
+    "answer": "array",
+    "reasoning": "JavaScript has 7 primitive types: string, number, bigint, boolean, undefined, symbol, and null. Arrays are objects, not primitives — they are instances of the Array constructor."
+  },
+  {
+    "question": "What is the default port number for HTTPS?",
+    "options": [
+      "80",
+      "8080",
+      "443",
+      "3000"
+    ],
+    "answer": "443",
+    "reasoning": "HTTPS uses port 443 by default. Port 80 is the default for HTTP (unencrypted). Port 8080 is commonly used as an alternative HTTP port, and 3000 is often used in development servers."
+  },
+  {
+    "question": "Which sorting algorithm has the best average-case time complexity?",
+    "options": [
+      "Bubble Sort — O(n²)",
+      "Merge Sort — O(n log n)",
+      "Selection Sort — O(n²)",
+      "Insertion Sort — O(n²)"
+    ],
+    "answer": "Merge Sort — O(n log n)",
+    "reasoning": "Merge Sort has an average (and worst-case) time complexity of O(n log n), which is optimal for comparison-based sorting. Bubble, Selection, and Insertion sorts all average O(n²)."
+  },
+  {
+    "question": "In networking, what does DNS stand for?",
+    "options": [
+      "Data Network Service",
+      "Domain Name System",
+      "Digital Name Server",
+      "Distributed Network Standard"
+    ],
+    "answer": "Domain Name System",
+    "reasoning": "DNS stands for Domain Name System. It translates human-readable domain names (like google.com) into IP addresses that computers use to identify each other on the network."
+  },
+  {
+    "question": "Which of the following is an example of a NoSQL database?",
+    "options": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Oracle"
+    ],
+    "answer": "MongoDB",
+    "reasoning": "MongoDB is a document-oriented NoSQL database that stores data in flexible, JSON-like documents. PostgreSQL, MySQL, and Oracle are all relational (SQL) databases."
+  },
+  {
+    "question": "What does the 'git clone' command do?",
+    "options": [
+      "Creates a new branch",
+      "Copies a remote repository to your local machine",
+      "Merges two branches together",
+      "Deletes a repository"
+    ],
+    "answer": "Copies a remote repository to your local machine",
+    "reasoning": "'git clone' creates a local copy of a remote repository, including all files, branches, and commit history. It's typically the first command used when starting to work with an existing project."
+  },
+  {
+    "question": "What is the purpose of an API?",
+    "options": [
+      "To style web pages",
+      "To allow different software systems to communicate",
+      "To compile source code",
+      "To encrypt data"
+    ],
+    "answer": "To allow different software systems to communicate",
+    "reasoning": "An API (Application Programming Interface) defines the methods and data formats that software components use to communicate with each other, enabling integration between different systems and services."
+  }
+]
